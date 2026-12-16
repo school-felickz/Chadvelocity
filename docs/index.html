@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chad Bentz's Fall 2006 CIS 242 travel agency project. Explore the original catalog and try a simulated checkout.">
+  <title>Chadvelocity | CIS 242</title>
+  <link rel="icon" href="frames/home/images/GnomeGuy.jpg">
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a href="#content" id="skip">Skip to content</a>
+  <header>
+    <a href="#home"><img src="images/hdr_tcy_logo_hrz.gif" width="189" height="58" alt="Chadvelocity home"></a>
+    <div>
+      <strong>Welcome to Chadvelocity!</strong>
+      <div id="member"></div>
+      <div class="services"><a href="#help">Customer Care</a> &nbsp;|&nbsp; <a href="#cart">My Cart (<span id="count">0</span>)</a></div>
+    </div>
+  </header>
+  <nav aria-label="Travel catalog"></nav>
+  <div id="info">
+    <a href="#about">About the Designer</a>
+    <a href="#course">Course Information</a>
+    <a href="#revisions">Project Revisions</a>
+    <a href="#professor">Meet the Professor</a>
+    <a href="https://github.com/school-felickz/Chadvelocity/tree/main">Directory Structure</a>
+  </div>
+  <main id="content" tabindex="-1">
+    <noscript>Enable JavaScript to explore this 2006 travel agency demo.</noscript>
+  </main>
+  <footer>
+    <div>Chad Bentz &middot; CIS 242 &middot; Fall 2006 &middot; <a href="https://github.com/school-felickz/Chadvelocity">Original project</a></div>
+    <div>© 1996–2006 Travelocity.com LP. All rights reserved.<br>
+    Travelocity and the Stars Design are trademarks of Travelocity.com LP.<br>
+    Use of this Web site is for SCHOOL PROJECT DEMONSTRATION ONLY.</div>
+  </footer>
+  <template id="home">
+    <section class="center">
+      <h1>Welcome to Chadvelocity.com</h1>
+      <img class="gnome" src="frames/home/images/GnomeGuy.jpg" width="150" height="234" alt="The roaming gnome">
+      <p><b class="attention">ATTENTION!</b></p>
+      <p>This site was developed for a travel agency project by Chad Bentz at Kutztown University.</p>
+      <p>All of the travel packages, destinations, accommodations and forms are for demonstration only.</p>
+      <p>I will not pay for anyone’s travel accommodations to any destination in any way, shape or form.</p>
+    </section>
+  </template>
+  <template id="about">
+    <section class="center"><h1>Meet the Designer</h1>
+      <img src="frames/home/images/chad.jpg" alt="Chad Bentz in 2006">
+      <p>Chad M. Bentz<br>Age 22 in 2006<br>Computer Science<br>Kutztown University</p>
+    </section>
+  </template>
+  <template id="course">
+    <h1>Course Information</h1>
+    <p class="center">CIS 242 &middot; Scripting Languages<br>Dr. Joo Tan<br>Fall 2006<br>Department of Computer Science<br>Kutztown University</p>
+  </template>
+  <template id="professor">
+    <h1>Meet the Professor</h1>
+    <p class="center">Dr. Joo Tan<br>Assistant Professor of Computer Science<br>Kutztown University, Fall 2006</p>
+  </template>
+  <template id="revisions">
+    <h1>Revision History</h1>
+    <table>
+      <thead><tr><th>Revision date</th><th>Description</th></tr></thead>
+      <tbody>
+        <tr><td>November 2, 2006</td><td>User interface created</td></tr>
+        <tr><td>November 21, 2006</td><td>Shopping cart implemented</td></tr>
+        <tr><td>November 28, 2006</td><td>Customer info and confirmation implemented</td></tr>
+        <tr><td>December 7, 2006 (scheduled)</td><td>Thank-you page and database submission</td></tr>
+      </tbody>
+    </table>
+  </template>
+  <template id="help">
+    <h1>Customer Care</h1>
+    <p>This is a classroom demo. Choose a category and click a product name or photo for details. Add items to your cart, change quantities, then try a simulated checkout.</p>
+    <p>No reservations, payments or emails are sent. The cart and optional demo profile stay in this browser. Use made-up names only.</p>
+    <p><button id="reset">Clear this demo’s saved data</button></p>
+  </template>
+</body>
+</html>

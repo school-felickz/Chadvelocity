@@ -1,0 +1,66 @@
+/* Keep the navy header, white tabs and catalog proportions of the Fall 2006 site. */
+* {box-sizing:border-box}
+body {margin:10px auto; max-width:766px; background:#036; color:#fff}
+header, nav, #info, footer {font-family:Arial,Helvetica,sans-serif}
+header, footer, .actions {display:flex; align-items:center; justify-content:space-between; gap:10px}
+header {text-align:right; font-size:12px; padding:0 5px 6px; border-bottom:1px solid #6a87a7}
+header a, footer a, header .link {color:white}
+header strong {display:block; margin-bottom:4px}
+.services {margin-top:18px}
+#skip {position:absolute; left:-9999px}
+#skip:focus {left:5px; background:white; padding:10px; z-index:3}
+nav {display:flex; padding:0 10px; font-size:13px; font-weight:bold; flex-wrap:wrap}
+nav div {position:relative}
+nav a {display:block; text-decoration:none; color:white; padding:8px 10px}
+nav a[aria-current] {color:#036; background:white}
+nav a:hover, nav a:focus {background:#40668c; color:white}
+.dropdown {display:none; position:absolute; z-index:2; min-width:154px; background:#ccd6e0}
+.dropdown a {color:#003; border-bottom:1px solid #40668c; font-weight:normal}
+nav div:last-child .dropdown {right:0}
+nav div:focus-within .dropdown {display:block}
+@media (hover:hover) {nav div:hover .dropdown {display:block}}
+#info {display:flex; gap:5px 14px; flex-wrap:wrap; font-size:12px; background:#fff; padding:10px 14px; border-bottom:2px solid #036}
+#info a {color:#036; text-decoration:none}
+#info a:hover {text-decoration:underline}
+main {background:white; color:black; padding:18px 22px 26px; min-height:420px; outline:none}
+h1 {font-size:30px; text-align:center; margin:2px 0 20px}
+.center {text-align:center; line-height:1.35}
+.center p {margin:10px auto}
+.attention {background:#e50000; color:white; padding:2px 5px}
+footer {padding:10px 4px; font-size:10px; line-height:1.45; text-align:right}
+footer div:first-child {text-align:left}
+button {cursor:pointer; padding:4px 9px}
+button:disabled {cursor:default}
+.link, .photo {background:none; border:none; color:#0000bb; padding:0; font:inherit; text-decoration:underline; text-align:left}
+article {display:grid; grid-template-columns:114px 1fr 107px auto; align-items:center; gap:14px; padding:12px 0; border-bottom:1px solid #d3dfec}
+article:last-child {border:none}
+.photo img {display:block; width:106px; height:74px; object-fit:contain}
+.details {font-size:14px; margin-top:6px; line-height:1.25}
+table {border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums}
+th,td {border:1px solid #aaa; padding:9px; text-align:right}
+th,tfoot {background:#dedede}
+td:first-child,thead th:first-child {text-align:left}
+td input {width:48px; padding:4px}
+td button.link {font-size:13px; margin-top:5px}
+.actions {margin-top:22px}
+form input {padding:5px; margin:4px; font-size:16px}
+@media(max-width:720px) {
+  body {margin:6px}
+  header {font-size:11px}
+  header img {width:36vw; max-width:175px; height:auto}
+  nav {display:grid; grid-template-columns:repeat(4,1fr); text-align:center; padding:0; font-size:12px}
+  nav a {padding:10px 2px}
+  nav div:nth-child(4n) .dropdown, nav div:nth-child(4n+3) .dropdown {right:0}
+  #info {font-size:11px; gap:10px; justify-content:center; border-top:1px solid #036}
+  main {padding:16px 10px; min-height:340px}
+  h1 {font-size:24px}
+  article {grid-template-columns:86px 1fr auto; gap:8px}
+  .photo {grid-row:span 2}
+  .photo img {width:84px}
+  article div:nth-child(2) {grid-column:span 2}
+  article span {font-size:14px}
+  table {font-size:13px}
+  td, th {padding:5px 3px}
+  td input {width:40px; padding:2px}
+  footer {flex-direction:column; text-align:center}
+}
